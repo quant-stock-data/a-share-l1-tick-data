@@ -70,6 +70,7 @@ Read [AI replay use cases](./docs/AI_REPLAY.md), [field reference](./docs/FIELDS
 
 **QQ:** 2565473796 — please mention **GitHub L1 Tick**.  
 **WeChat Official Account:** 代码炒家阿凯
+**Website:** [www.atick.shop](https://www.atick.shop)
 
 <table><tr><td align="center"><img src="./assets/qq-qrcode.png" width="210" alt="QQ QR"><br>QQ</td><td align="center"><img src="./assets/wechat-qrcode.png" width="210" alt="WeChat Official Account QR"><br>代码炒家阿凯</td></tr></table>
 

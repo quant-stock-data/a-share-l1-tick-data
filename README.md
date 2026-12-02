@@ -130,6 +130,8 @@ AI 使用提示词和实施边界：[docs/AI_REPLAY.md](./docs/AI_REPLAY.md)。
 
 **公众号：代码炒家阿凯**，欢迎关注 A 股数据、AI 应用与量化相关内容。
 
+**官方网站：[www.atick.shop](https://www.atick.shop)**
+
 <table>
 <tr>
 <td align="center"><img src="./assets/qq-qrcode.png" alt="QQ 联系二维码" width="210"><br><b>QQ：2565473796</b></td>
